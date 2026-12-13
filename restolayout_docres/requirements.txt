@@ -1,0 +1,13 @@
+# PyTorch (CUDA 12.8): pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+torch>=2.1
+torchvision>=0.16
+opencv-python-headless>=4.8
+scikit-image>=0.21
+einops
+tqdm
+pandas
+tabulate
+numpy
+pillow
+pyarrow
+scikit-learn
