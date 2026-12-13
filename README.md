@@ -113,6 +113,7 @@ Test kümesinden 24 fişte toplam süre ortalama 2,6 sn, en fazla 3,8 sn oldu (r
 SROIE [3] kullanılır: 626 eğitim ve 347 test fişi. Takımın doğrulama kümesi eğitim fişlerinden ayrılmış 100 fiştir
 (`splits/val_takim.txt`); kalan 526 fiş LayoutLM'in ve DocRes ince ayarının eğitiminde kullanılır. Sınıflandırıcı aynı
 büyüklükte ayrı bir bölmeyle eğitildi (`classifier_training/`). Test fişleri hiçbir eğitimde kullanılmaz.
+Bölmenin nasıl yapıldığı ve kopya fişlerin listesi: [`docs/VERI.md`](docs/VERI.md).
 
 1. SROIE arşivini (görüntüler, kelime kutuları ve BIO etiketleri) indirip `data/indirilen/` altına açın:
    https://drive.google.com/file/d/1ZyxAw1d-9UvhgNLGRvsJK4gBCMf0VpGD
