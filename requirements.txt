@@ -1,0 +1,15 @@
+# PyTorch ayrıca kurulur (README, Kurulum 2. adım): torch==2.11.0+cu128, torchvision==0.26.0+cu128
+einops==0.8.2
+gradio==6.33.0
+matplotlib==3.11.2
+numpy==2.5.5
+opencv-python==5.1.0.95
+pandas==3.1.2
+pillow==13.0.0
+pytesseract==0.3.13
+RapidFuzz==3.14.7
+scikit-image==0.26.0
+scikit-learn==1.10.0
+scipy==1.18.1
+tqdm==4.70.1
+transformers==5.27.1

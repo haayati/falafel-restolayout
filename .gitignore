@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Yerel veri, çıktılar ve veritabanı (README "Veri" bölümü)
+data/
+runs/
+*.db
+*.zip
+
+# Dışarıdan indirilen kod ve ağırlıklar (scripts/download_models.py)
+third_party/
+models/layoutlm/
+
+# Sınıflandırıcı eğitiminin yerel çıktıları
+classifier_training/data/
+classifier_training/runs/
+classifier_training/figures/
+
+# Geliştirme notları
+DEVAM.md
+
+# Makale grafiklerinin çıktısı (scripts/make_paper_figures.py)
+paper/
