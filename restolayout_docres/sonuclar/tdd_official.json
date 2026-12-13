@@ -1,0 +1,15 @@
+{
+ "dataset": "tdd",
+ "mode": "official",
+ "n": 1600,
+ "psnr": 27.365,
+ "ssim": 0.9727,
+ "paper_psnr": 27.35,
+ "paper_ssim": 0.9723,
+ "psnr_gap": 0.015,
+ "ssim_gap": 0.0004,
+ "goal2_met": true,
+ "mean_sec": 0.025,
+ "gpu": "NVIDIA L40S",
+ "data": "/root/falafel/data/repro/tdd"
+}

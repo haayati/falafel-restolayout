@@ -1,0 +1,15 @@
+{
+ "dataset": "realdae",
+ "mode": "ours",
+ "n": 150,
+ "psnr": 24.697,
+ "ssim": 0.9134,
+ "paper_psnr": 24.65,
+ "paper_ssim": 0.9219,
+ "psnr_gap": 0.047,
+ "ssim_gap": -0.0085,
+ "goal2_met": true,
+ "mean_sec": 1.193,
+ "gpu": "NVIDIA L40S",
+ "data": "/root/falafel/data/repro/realdae"
+}
